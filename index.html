@@ -1,26 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Random Quote Generator</title>
+</head>
+<body>
+
+<h2>Click the button to get a famous quote</h2>
+
+<button id="quoteBtn">Click Me</button>
+<p id="quoteDisplay"></p>
+
 <script>
-document.addEventListener("DOMContentLoaded", function() {
+
+const quotes = [
+    "The only limit to our realization of tomorrow is our doubts of today. - FDR",
+    "In the middle of every difficulty lies opportunity. - Einstein",
+    "Success is not final, failure is not fatal. - Churchill",
+    "Do what you can, with what you have. - Roosevelt",
+    "Dream big and dare to fail. - Norman Vaughan",
+    "Stay hungry, stay foolish. - Steve Jobs",
+    "Turn your wounds into wisdom. - Oprah",
+    "Act as if what you do makes a difference. - William James",
+    "Believe you can and you're halfway there. - Roosevelt",
+    "Happiness depends upon ourselves. - Aristotle"
+];
+
+
+const button = document.getElementById("quoteBtn");
+const display = document.getElementById("quoteDisplay");
+
+
+button.addEventListener("click", function() {
     
-    const quotes = [
-        "The only limit to our realization of tomorrow is our doubts of today. - FDR",
-        "In the middle of every difficulty lies opportunity. - Einstein",
-        "Success is not final, failure is not fatal. - Churchill",
-        "Do what you can, with what you have. - Roosevelt",
-        "Dream big and dare to fail. - Norman Vaughan",
-        "Stay hungry, stay foolish. - Steve Jobs",
-        "Turn your wounds into wisdom. - Oprah",
-        "Act as if what you do makes a difference. - William James",
-        "Believe you can and you're halfway there. - Roosevelt",
-        "Happiness depends upon ourselves. - Aristotle"
-    ];
-
-    const button = document.getElementById("quoteBtn");
-    const display = document.getElementById("quoteDisplay");
-
-    button.addEventListener("click", function() {
-        const randomIndex = Math.floor(Math.random() * quotes.length);
-        display.textContent = quotes[randomIndex];
-    });
-
+    const randomIndex = Math.floor(Math.random() * quotes.length);
+    
+   
+    display.textContent = quotes[randomIndex];
 });
 </script>
+
+</body>
+</html>
